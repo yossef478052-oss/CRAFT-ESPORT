@@ -1,0 +1,6 @@
+/* Home page: game mode cards and statistics strip */
+.modes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:-44px;position:relative}
+.mode{--fd:to right;position:relative;height:132px;display:flex;align-items:center;background:var(--s1);border:1px solid var(--ln);border-radius:6px;overflow:hidden;transition:.25s}[dir=rtl] .mode{--fd:to left}
+.mode img{position:absolute;inset-block:0;inset-inline-start:0;width:58%;height:100%;object-fit:cover;object-position:center 30%;-webkit-mask-image:linear-gradient(var(--fd),#000 55%,transparent);mask-image:linear-gradient(var(--fd),#000 55%,transparent)}
+.mode:hover{border-color:var(--red);transform:translateY(-3px)}.mode div{position:relative;width:50%;margin-inline-start:auto;padding:0 20px}.mode b{font:italic 800 26px Inter,sans-serif;line-height:1.2}.mode small{display:block;color:var(--mu);font-size:14px}.mode i{color:var(--red2);font-style:normal;font-size:13px;display:flex;gap:4px;align-items:center;margin-top:6px;font-weight:600}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--ln);background:var(--s1);border-radius:4px}.stats div{padding:22px;text-align:center;border-inline-end:1px solid var(--ln)}.stats div:last-child{border:0}.stats b{display:block;font-size:26px;color:var(--mu)}.stats svg{color:var(--red2);width:26px;height:26px}

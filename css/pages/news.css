@@ -1,0 +1,2 @@
+/* News article page */
+.art{max-width:720px;margin:auto}.art .tb{aspect-ratio:21/9;border-radius:4px;margin-bottom:20px}.nt{min-width:0;overflow-wrap:anywhere;display:flex;gap:12px;padding:14px;border:1px solid var(--ln);background:var(--s1);border-radius:4px;margin-bottom:8px}.nt.un{border-inline-start:3px solid var(--red)}

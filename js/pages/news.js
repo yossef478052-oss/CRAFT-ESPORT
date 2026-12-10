@@ -1,0 +1,3 @@
+/* Page script: news */
+Pages["news"]=function(){return '<div class="w pg"><h1>'+t('الأخبار','News')+'</h1><p class="sub" style="padding:0">'+t('مقالات نموذجية للعرض.','Sample articles for layout.')+'</p><div class="grid">'+NEWS.map(ncard).join('')+'</div></div>'};
+Pages["news-details"]=function(i){var n=NEWS[i];if(!n)return '<div class="w pg">'+empty('newspaper',t('المقال غير موجود','Article not found'),'')+'</div>';return '<div class="w pg"><article class="art"><div class="tb" style="--ti:url('+IMG[n.img]+')"></div><div class="meta">'+n.d+'</div><h1 style="margin:8px 0 14px">'+t(n.n[0],n.n[1])+'</h1><p>'+t(n.s[0],n.s[1])+'</p><a class="btn o sm" href="'+U('pages/news.html')+'">'+I('arrow-left','fl')+t('كل الأخبار','All news')+'</a></article></div>'};

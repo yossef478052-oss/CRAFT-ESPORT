@@ -1,0 +1,2 @@
+/* Admin dashboard layout */
+.adm{display:grid;grid-template-columns:200px 1fr;gap:24px}.side{display:flex;flex-direction:column;gap:2px}.side button{display:flex;gap:8px;background:none;border:0;padding:10px 12px;color:var(--mu);cursor:pointer;border-radius:4px;text-align:start}.side .on{background:var(--s2);color:#fff;box-shadow:inset 3px 0 var(--red)}[dir=rtl] .side .on{box-shadow:inset -3px 0 var(--red)}
